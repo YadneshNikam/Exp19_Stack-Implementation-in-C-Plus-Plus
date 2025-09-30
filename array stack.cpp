@@ -1,4 +1,5 @@
-//yashrastogi 24070123135 exp-19
+//Yadnesh Nikam \
+//24070123134
 #include<iostream>
 using namespace std;
 const int SIZE = 5;
@@ -49,4 +50,5 @@ Popped: 20
 Popped: 10
 Stack Underflow
 The array is : 10 20 30 40 50
+
 */
